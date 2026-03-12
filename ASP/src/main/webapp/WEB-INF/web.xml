@@ -1,0 +1,35 @@
+<web-app>
+
+	<context-param>
+	
+		<param-name>pgurl</param-name>
+		<param-value>jdbc:mysql://localhost:3306/pg_find</param-value>
+		
+	</context-param>
+		<context-param>
+	
+		<param-name>tapurl</param-name>
+		<param-value>jdbc:mysql://localhost:3306/tapacademy</param-value>
+		</context-param>
+		
+		<context-param>
+		<param-name>un</param-name>
+		<param-value>root</param-value>
+		</context-param>
+		<context-param>
+		
+		<param-name>psw</param-name>
+		<param-value>root</param-value>
+		</context-param>
+		<context-param>
+		
+		<param-name>drivercon</param-name>
+		<param-value>com.mysql.cj.jdbc.Driver</param-value>
+		
+	</context-param>
+	
+	
+    <welcome-file-list>
+        <welcome-file>loginpage.html</welcome-file>
+    </welcome-file-list>
+</web-app>

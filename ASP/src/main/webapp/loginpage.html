@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tap Academy</title>
+
+    <link rel="stylesheet" href="loginpage.css" />
+
+  </head>
+
+  <body>
+    <div class="video-bg">
+      <!-- Background Video -->
+      <video autoplay muted loop playsinline>
+        <source src="assets/tapvideo.mp4" type="video/mp4" />
+      </video>
+
+      <!-- Dark Overlay -->
+      <div class="overlay"></div>
+
+      <!-- Center Form -->
+      <div class="form-container">
+        <form class="login-form" action = "loginpage" method = "post"  >
+          <h2>Welcome Back</h2>
+          <p>Please enter your Tap ID</p>
+
+          <div class="input-group">
+            <input type="text" id="tapid" name = "tapid" required />
+            <label for="tapid">Tap ID</label>
+          </div>
+
+          <button type="submit">Continue</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
